@@ -1,3 +1,5 @@
+// Copyright (c) 2026 RikkaX | https://github.com/Rikka06/VpnCloneHook
+// PolyForm Noncommercial License 1.0.0 (noncommercial only; no resale or commercial use)
 package io.github.isxlan0.vpnclonehook;
 
 import android.net.LinkProperties;

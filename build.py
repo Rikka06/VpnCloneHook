@@ -1,3 +1,5 @@
+# Copyright (c) 2026 RikkaX | https://github.com/Rikka06/VpnCloneHook
+# PolyForm Noncommercial License 1.0.0 (noncommercial only; no resale or commercial use)
 """Standalone pure-LSPosed APK build for VpnCloneHook (no KSU module shell)."""
 from pathlib import Path
 import os, shutil, subprocess, zipfile
