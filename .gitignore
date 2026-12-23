@@ -1,0 +1,31 @@
+# Build outputs and caches
+/build/
+/dist/
+/.local/
+__pycache__/
+*.py[cod]
+*.class
+*.dex
+*.apk
+*.aab
+*.idsig
+*.o
+*.obj
+
+# Local credentials and temporary files
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

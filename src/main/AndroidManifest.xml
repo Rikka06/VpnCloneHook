@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.github.isxlan0.vpnclonehook"
+    android:versionCode="1"
+    android:versionName="1.0.0">
+    <uses-sdk android:minSdkVersion="37" android:targetSdkVersion="37" />
+    <application
+        android:label="VPN Clone Hook"
+        android:allowBackup="false"
+        android:hasCode="true" />
+</manifest>
